@@ -42,7 +42,7 @@ export default function PrivacyPolicy() {
                 <h1 className="text-4xl font-bold tracking-tighter text-gray-900">
                   Privacy Policy
                 </h1>
-                <p className="text-gray-600">Last updated: August 24, 2026</p>
+                <p className="text-gray-600">Last updated: December 17, 2026</p>
                 <p className="text-lg leading-8">
                   This policy explains how ViaNJ handles information when you
                   use the ViaNJ iOS app or visit vianj.app. ViaNJ is an
@@ -54,9 +54,8 @@ export default function PrivacyPolicy() {
               <Section title="Information the app handles">
                 <p>
                   ViaNJ handles only the information needed to provide train,
-                  ticket, subscription, recovery, security, and support
-                  features. Depending on which features you use, this may
-                  include:
+                  ticket, recovery, security, and support features. Depending on
+                  which features you use, this may include:
                 </p>
                 <ul className="list-disc space-y-3 pl-6">
                   <li>
@@ -74,8 +73,7 @@ export default function PrivacyPolicy() {
                   <li>
                     <strong>Ticket and purchase information:</strong> selected
                     stations, fare type, ticket quantity, price, confirmation
-                    and receipt identifiers, ticket status, and subscription
-                    status.
+                    and receipt identifiers, and ticket status.
                   </li>
                   <li>
                     <strong>Installation identifier:</strong> a random token
@@ -86,8 +84,8 @@ export default function PrivacyPolicy() {
                   <li>
                     <strong>Product interaction and diagnostics:</strong> app
                     version and build, iOS version, a temporary session ID,
-                    feature events such as app launch, checkout progress,
-                    subscription actions, and ticket recovery outcomes, plus
+                    feature events such as app launch, checkout progress, and
+                    ticket recovery outcomes, plus
                     limited technical attributes. ViaNJ also derives a
                     one-way, pseudonymous analytics identifier from the
                     installation credential on its server. Diagnostic events
@@ -107,10 +105,6 @@ export default function PrivacyPolicy() {
                   </li>
                   <li>
                     route and recover NJ Transit ticket receipts;
-                  </li>
-                  <li>
-                    provide ViaNJ Pro, restore purchases, and determine whether
-                    subscription features are available;
                   </li>
                   <li>
                     protect the service, prevent misuse, diagnose failures, and
@@ -145,17 +139,10 @@ export default function PrivacyPolicy() {
                 </p>
               </Section>
 
-              <Section title="Payments and subscriptions">
+              <Section title="Fare payments">
                 <p>
-                  ViaNJ Pro is an optional auto-renewable subscription sold and
-                  billed by Apple through StoreKit. Apple processes the
-                  purchase and makes subscription status available to the app.
-                  ViaNJ does not receive your Apple Account password or full
-                  payment-card details from Apple.
-                </p>
-                <p>
-                  NJ Transit fares are separate from ViaNJ Pro. NJ Transit and
-                  its payment provider, TrustCommerce, process fare payments.
+                  NJ Transit and its payment provider, TrustCommerce, process
+                  fare payments.
                   Payment information entered on their secure checkout is
                   governed by their policies. ViaNJ does not store payment-card
                   details on ViaNJ servers.
@@ -204,7 +191,7 @@ export default function PrivacyPolicy() {
 
               <Section title="Private iCloud ticket backup">
                 <p>
-                  ViaNJ Pro can automatically back up eligible checkout tickets
+                  ViaNJ can automatically back up eligible checkout tickets
                   to your private iCloud database using Apple CloudKit. ViaNJ
                   does not operate or have access to a shared server database
                   containing these backups. Apple processes and stores the
@@ -256,8 +243,8 @@ export default function PrivacyPolicy() {
                 <p>Information may be processed by:</p>
                 <ul className="list-disc space-y-2 pl-6">
                   <li>
-                    <strong>Apple:</strong> App Store subscriptions, purchase
-                    status, Apple Wallet, notifications, and platform services;
+                    <strong>Apple:</strong> Apple Wallet, notifications, and
+                    platform services;
                   </li>
                   <li>
                     <strong>NJ Transit:</strong> schedules, alerts, account
@@ -335,10 +322,6 @@ export default function PrivacyPolicy() {
               <Section title="Your choices and rights">
                 <ul className="list-disc space-y-2 pl-6">
                   <li>Disable anonymous diagnostics in ViaNJ Settings.</li>
-                  <li>
-                    Manage or cancel ViaNJ Pro in your Apple subscription
-                    settings.
-                  </li>
                   <li>
                     Remove saved ticket-payment information and linked
                     companion access in ViaNJ Settings.
