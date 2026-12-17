@@ -17,12 +17,8 @@ export function Description() {
             to Apple Wallet for quick access.
           </p>
           <p className="text-gray-700">
-            ViaNJ Pro is an optional $4.99/month auto-renewable subscription
-            that unlocks integrated ticket purchasing, automatic import, and
-            purchase recovery. NJ Transit sells and charges each fare
-            separately; fares are not included with ViaNJ Pro. Schedules,
-            alerts, existing tickets, manual receipt recovery, activation, and
-            Apple Wallet do not require a subscription.
+            Buy NJ Transit rail tickets in the app, with automatic ticket import
+            and purchase recovery. NJ Transit sells and charges for each fare.
           </p>
         </div>
       </div>

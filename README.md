@@ -53,7 +53,7 @@ The application will be available at [http://localhost:3000](http://localhost:30
 
 ## Features
 
-- Modern, responsive design
+- Responsive landing page with App Store and TestFlight links in the hero
 - Animated background effects
 - Screenshot showcase
 - Type-safe development with TypeScript
