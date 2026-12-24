@@ -44,6 +44,10 @@ The application will be available at [http://localhost:3000](http://localhost:30
 - `/types` - TypeScript type definitions
 - `/lib` - Utility functions and shared logic
 
+## App icon
+
+The homepage uses the 1024 × 1024 production icon from the ViaNJ iOS app’s `AppIcon.appiconset`. The favicon and web app manifest icons are resized from the same artwork.
+
 ## Development
 
 - `yarn dev` - Start the development server with Turbopack
