@@ -46,7 +46,11 @@ export default function LandingPage() {
     },
     {
       src: "/screenshots/9.jpg",
-      alt: "An NJ Transit Lock Screen suggestion and the demo ticket it opens in Apple Wallet",
+      alt: "An NJ Transit ticket suggestion on the iPhone Lock Screen",
+    },
+    {
+      src: "/screenshots/10.jpg",
+      alt: "An opened demo NJ Transit train ticket in Apple Wallet",
     },
   ];
 
