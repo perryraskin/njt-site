@@ -40,6 +40,14 @@ export default function LandingPage() {
       src: "/screenshots/7.jpg",
       alt: "Summit route map with scheduled stops and notification buttons",
     },
+    {
+      src: "/screenshots/8.jpg",
+      alt: "Adding an activated NJ Transit ticket to Apple Wallet",
+    },
+    {
+      src: "/screenshots/9.jpg",
+      alt: "An NJ Transit ticket available from the iPhone Lock Screen",
+    },
   ];
 
   return (
