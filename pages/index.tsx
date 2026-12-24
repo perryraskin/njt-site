@@ -14,31 +14,43 @@ export default function LandingPage() {
   const screenshots: Screenshot[] = [
     {
       src: "/screenshots/1.jpg",
-      alt: "ViaNJ live departures with boarding status and track predictions",
+      alt: "New York Penn Station departures with predicted tracks and favorite stations",
     },
     {
       src: "/screenshots/2.jpg",
-      alt: "ViaNJ My Tickets screen with an active NJ Transit ticket",
+      alt: "Rail Radar showing active NJ Transit trains across northern New Jersey",
     },
     {
       src: "/screenshots/3.jpg",
-      alt: "An activated NJ Transit ticket ready to add to Apple Wallet",
+      alt: "A pinned Lake Hopatcong departure with its posted track above trains grouped by line",
     },
     {
       src: "/screenshots/4.jpg",
-      alt: "ViaNJ integrated ticket checkout route selection",
+      alt: "What to expect for a Summit train, with historical delays and recent alerts",
     },
     {
       src: "/screenshots/5.jpg",
-      alt: "An NJ Transit ticket available from the iPhone Lock Screen",
+      alt: "Hoboken to Summit ticket prices via Newark Broad Street and Secaucus",
     },
     {
       src: "/screenshots/6.jpg",
-      alt: "ViaNJ Rail Radar showing live trains across the NJ Transit rail system",
+      alt: "Favorite stations with New York Penn Station set to open at launch",
     },
     {
       src: "/screenshots/7.jpg",
-      alt: "ViaNJ journey map showing live train and rider locations for a departure",
+      alt: "Summit route map with scheduled stops and notification buttons",
+    },
+    {
+      src: "/screenshots/8.jpg",
+      alt: "Adding an activated NJ Transit ticket to Apple Wallet",
+    },
+    {
+      src: "/screenshots/9.jpg",
+      alt: "An NJ Transit ticket suggestion on the iPhone Lock Screen",
+    },
+    {
+      src: "/screenshots/10.jpg",
+      alt: "An opened demo NJ Transit train ticket in Apple Wallet",
     },
   ];
 
