@@ -7,6 +7,9 @@ import { FeatureOverview } from "../components/FeatureOverview";
 import { Footer } from "../components/Footer";
 
 const title = "ViaNJ: NJ Transit Trains & Tickets | Official App";
+const socialImage = "https://www.vianj.app/og.png";
+const socialImageAlt =
+  "ViaNJ app icon and wordmark. Your train. Your ticket. One app. Download on the App Store at www.vianj.app.";
 const description =
   "See live NJ Transit rail departures, track predictions, service alerts, tickets, checkout, recovery, and Apple Wallet tools in ViaNJ for iPhone.";
 
@@ -64,20 +67,16 @@ export default function LandingPage() {
         <meta property="og:url" content="https://www.vianj.app/" />
         <meta property="og:title" content={title} />
         <meta property="og:description" content={description} />
-        <meta
-          property="og:image"
-          content="https://www.vianj.app/og.jpg"
-        />
+        <meta property="og:image" content={socialImage} />
+        <meta property="og:image:type" content="image/png" />
         <meta property="og:image:width" content="1280" />
         <meta property="og:image:height" content="672" />
-        <meta
-          property="og:image:alt"
-          content="ViaNJ: Trains & Tickets"
-        />
+        <meta property="og:image:alt" content={socialImageAlt} />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={title} />
         <meta name="twitter:description" content={description} />
-        <meta name="twitter:image" content="https://www.vianj.app/og.jpg" />
+        <meta name="twitter:image" content={socialImage} />
+        <meta name="twitter:image:alt" content={socialImageAlt} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
