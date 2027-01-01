@@ -16,44 +16,54 @@ const description =
 export default function LandingPage() {
   const screenshots: Screenshot[] = [
     {
-      src: "/screenshots/1.jpg",
-      alt: "New York Penn Station departures with predicted tracks and favorite stations",
+      src: "/screenshots/01-departures.webp",
+      title: "Departures",
+      alt: "New York Penn Station departures with favorite stations, service alerts, live delays and track predictions",
     },
     {
-      src: "/screenshots/2.jpg",
-      alt: "Rail Radar showing active NJ Transit trains across northern New Jersey",
+      src: "/screenshots/02-outlook.webp",
+      title: "Outlook",
+      alt: "Train 3823 outlook with past delays, recent alerts and a summary of what to expect",
     },
     {
-      src: "/screenshots/3.jpg",
-      alt: "A pinned Lake Hopatcong departure with its posted track above trains grouped by line",
+      src: "/screenshots/03-follow.webp",
+      title: "Follow a train",
+      alt: "A pinned Trenton Transit Center departure with Track 12 and the arrival time at Newark Penn",
     },
     {
-      src: "/screenshots/4.jpg",
-      alt: "What to expect for a Summit train, with historical delays and recent alerts",
+      src: "/screenshots/04-buy.webp",
+      title: "Buy tickets",
+      alt: "Ticket purchase from New York Penn to Newark Penn with passenger type, activation options and total fare",
     },
     {
-      src: "/screenshots/5.jpg",
-      alt: "Hoboken to Summit ticket prices via Newark Broad Street and Secaucus",
+      src: "/screenshots/05-my-tickets.webp",
+      title: "My Tickets",
+      alt: "An NJ Transit ticket in My Tickets with its expiration date, offline preparation and receipt recovery options",
     },
     {
-      src: "/screenshots/6.jpg",
-      alt: "Favorite stations with New York Penn Station set to open at launch",
+      src: "/screenshots/06-lockscreen.webp",
+      title: "Lock Screen Live Activity",
+      alt: "iPhone Lock Screen Live Activity showing the countdown for train 3823, Track 12 and arrival at Newark Penn",
     },
     {
-      src: "/screenshots/7.jpg",
-      alt: "Summit route map with scheduled stops and notification buttons",
+      src: "/screenshots/07-wallet.webp",
+      title: "Apple Wallet pass",
+      alt: "An open Apple Wallet demo pass from Secaucus Junction to New York Penn Station with a sample QR code marked DEMO-NOT-VALID",
     },
     {
-      src: "/screenshots/8.jpg",
-      alt: "Adding an activated NJ Transit ticket to Apple Wallet",
+      src: "/screenshots/08-radar.webp",
+      title: "Rail Radar",
+      alt: "Rail Radar map of live NJ Transit trains with a delay filter and details for train 3823",
     },
     {
-      src: "/screenshots/9.jpg",
-      alt: "An NJ Transit ticket suggestion on the iPhone Lock Screen",
+      src: "/screenshots/09-journey.webp",
+      title: "Journey",
+      alt: "Train 3823 journey map with the current location, upcoming stops and arrival reminders",
     },
     {
-      src: "/screenshots/10.jpg",
-      alt: "An opened demo NJ Transit train ticket in Apple Wallet",
+      src: "/screenshots/10-history.webp",
+      title: "Ticket History",
+      alt: "Ticket History showing used and expired tickets with past fares and validity dates",
     },
   ];
 

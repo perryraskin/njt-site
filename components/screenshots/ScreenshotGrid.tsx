@@ -11,22 +11,24 @@ export function ScreenshotGrid({
   onPreviewOpen,
 }: ScreenshotGridProps) {
   return (
-    <div className="hidden lg:flex lg:flex-wrap lg:justify-center gap-6">
+    <div className="hidden lg:grid lg:grid-cols-5 gap-5">
       {screenshots.map((screenshot, index) => (
-        <div key={index} className="max-w-[250px]">
-          <button
-            onClick={() => onPreviewOpen(index)}
-            className="w-full cursor-pointer transition-transform hover:scale-105 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 rounded-xl"
-          >
-            <Image
-              src={screenshot.src || "/placeholder.svg"}
-              width={250}
-              height={543}
-              alt={screenshot.alt}
-              className="rounded-xl shadow-md mb-2"
-            />
-          </button>
-        </div>
+        <button
+          key={screenshot.src}
+          onClick={() => onPreviewOpen(index)}
+          aria-label={`Enlarge ${screenshot.title}`}
+          className="cursor-pointer transition-transform hover:scale-105 focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 rounded-xl"
+        >
+          <Image
+            src={screenshot.src}
+            title={screenshot.title}
+            alt={screenshot.alt}
+            width={1000}
+            height={1250}
+            unoptimized
+            className="aspect-4/5 w-full h-auto object-contain rounded-xl shadow-md"
+          />
+        </button>
       ))}
     </div>
   );
